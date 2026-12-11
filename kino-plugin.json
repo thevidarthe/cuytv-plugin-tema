@@ -1,0 +1,22 @@
+{
+  "id": "cuy-theme",
+  "name": "Cuy Tema",
+  "description": "Paletas Andino y Noche para el fondo y las superficies de Cuy TV.",
+  "version": "1.1.0",
+  "apiVersion": 35,
+  "entry": "plugin.js",
+  "capabilities": [
+    "themes"
+  ],
+  "categories": [
+    "appearance"
+  ],
+  "provides": {
+    "theme.apply": true,
+    "theme.getCurrent": true
+  },
+  "signature": {
+    "algorithm": "SHA256withECDSA",
+    "authorKey": "571bdbbd69e197b40d8361fa86fe3018a02ad41f20bbe9a53f6ddefc7d29fe1f"
+  }
+}
